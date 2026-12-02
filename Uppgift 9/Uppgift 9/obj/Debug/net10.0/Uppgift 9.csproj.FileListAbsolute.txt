@@ -1,0 +1,15 @@
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\bin\Debug\net10.0\Uppgift 9.exe
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\bin\Debug\net10.0\Uppgift 9.deps.json
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\bin\Debug\net10.0\Uppgift 9.runtimeconfig.json
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\bin\Debug\net10.0\Uppgift 9.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\bin\Debug\net10.0\Uppgift 9.pdb
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.AssemblyInfoInputs.cache
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.AssemblyInfo.cs
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.csproj.CoreCompileInputs.cache
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\refint\Uppgift 9.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.pdb
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.genruntimeconfig.cache
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\ref\Uppgift 9.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter array1\Uppgift 9\Uppgift 9\obj\Debug\net10.0\Uppgift 9.csproj.Up2Date
